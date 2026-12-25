@@ -1,6 +1,6 @@
 Package: ggsegCerebellum
 Title: Cerebellar Atlases for the 'ggsegverse' Ecosystem
-Version: 0.0.2
+Version: 0.0.3
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -19,7 +19,7 @@ Encoding: UTF-8
 Depends:
     R (>= 4.1)
 Imports:
-    ggseg.formats
+    ggseg.formats (>= 0.0.4.9073)
 Suggests:
     ggseg,
     ggplot2,
