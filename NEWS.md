@@ -1,3 +1,11 @@
+# ggsegCerebellum 0.1.0
+
+- `buckner7`, `buckner17`, `ji10`, `mdtb10`, `nettekoven32`, `nettekoven68`
+  and `xue10` are rebuilt with the current ggseg.extra pipeline as S7
+  `ggseg_atlas` objects; `region` now follows the label/region/display
+  contract and `display` keeps the source spelling. Requires ggseg.formats
+  >= 0.0.4.9073.
+
 # ggsegCerebellum 0.0.2
 
 - Atlas 2D geometry migrated to the sf-optional `brain_polygons` format
