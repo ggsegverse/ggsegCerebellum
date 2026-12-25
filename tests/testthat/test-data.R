@@ -18,15 +18,16 @@ for (nm in atlas_names) {
 
     it("has proper region names", {
       expect_false(
-        any(grepl("^region_\\d+$", atlas$core$region)),
+        any(grepl("^region_\\d+$", ggseg.formats::atlas_regions(atlas))),
         info = paste(nm, "should not have generic region_N names")
       )
     })
 
     it("has vertex data for 3D rendering", {
-      expect_false(is.null(atlas$data$vertices))
-      expect_true("label" %in% names(atlas$data$vertices))
-      expect_true("vertices" %in% names(atlas$data$vertices))
+      vertices <- ggseg.formats::atlas_vertices(atlas)
+      expect_false(is.null(vertices))
+      expect_true("label" %in% names(vertices))
+      expect_true("vertices" %in% names(vertices))
     })
 
     it("renders with plot()", {
