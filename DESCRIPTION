@@ -21,7 +21,7 @@ Depends:
 Imports:
     ggseg.formats (>= 0.0.4.9073)
 Suggests:
-    ggseg,
+    ggseg (>= 2.2.1.9042),
     ggplot2,
     testthat (>= 3.0.0),
     vdiffr
