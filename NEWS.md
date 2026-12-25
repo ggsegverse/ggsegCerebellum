@@ -1,4 +1,4 @@
-# ggsegCerebellum 0.0.3
+# ggsegCerebellum 0.1.0
 
 - `buckner7`, `buckner17`, `ji10`, `mdtb10`, `nettekoven32`, `nettekoven68`
   and `xue10` are rebuilt with the current ggseg.extra pipeline as S7
