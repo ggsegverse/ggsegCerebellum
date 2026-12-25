@@ -17,7 +17,7 @@
       </button>
       <span class="navbar-brand">
         <a class="navbar-link" href="../index.html">ggsegCerebellum</a>
-        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.0.2</span>
+        <span class="version label label-default" data-toggle="tooltip" data-placement="bottom" title="">0.1.0</span>
       </span>
     </div>
 
@@ -47,6 +47,11 @@
       <small>Source: <a href="https://github.com/ggsegverse/ggsegCerebellum/blob/main/NEWS.md" class="external-link"><code>NEWS.md</code></a></small>
     </div>
 
+    <div class="section level2">
+<h2 class="page-header" data-toc-text="0.1.0" id="ggsegcerebellum-010">ggsegCerebellum 0.1.0<a class="anchor" aria-label="anchor" href="#ggsegcerebellum-010"></a></h2>
+<ul><li>
+<code>buckner7</code>, <code>buckner17</code>, <code>ji10</code>, <code>mdtb10</code>, <code>nettekoven32</code>, <code>nettekoven68</code> and <code>xue10</code> are rebuilt with the current ggseg.extra pipeline as S7 <code>ggseg_atlas</code> objects; <code>region</code> now follows the label/region/display contract and <code>display</code> keeps the source spelling. Requires ggseg.formats &gt;= 0.0.4.9073.</li>
+</ul></div>
     <div class="section level2">
 <h2 class="page-header" data-toc-text="0.0.2" id="ggsegcerebellum-002">ggsegCerebellum 0.0.2<a class="anchor" aria-label="anchor" href="#ggsegcerebellum-002"></a></h2>
 <ul><li>Atlas 2D geometry migrated to the sf-optional <code>brain_polygons</code> format (<code>ggseg.formats</code> 0.0.3). The atlases now render without <code>sf</code> and its GDAL/GEOS/PROJ system libraries, enabling wasm and air-gapped installs. Plots are unchanged.</li>
