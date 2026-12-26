@@ -24,7 +24,7 @@ knitr::opts_chunk$set(
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegCerebellum)](https://ggseg.r-universe.dev/ggsegCerebellum)
 <!-- badges: end -->
 
-Cerebellar atlases for the ggseg ecosystem.
+Cerebellar atlases for the ggsegverse.
 
 ## Installation
 
@@ -49,30 +49,17 @@ You can install this package from [GitHub](https://github.com/) with:
 pak::pak("ggsegverse/ggsegCerebellum")
 ```
 
-## Anatomical atlas
+## Buckner 7-network
 
 ```{r}
-#| label: cerebellum-anatom
+#| label: cerebellum-buckner7
 library(ggseg)
 library(ggsegCerebellum)
 library(ggplot2)
 
 ggplot() +
   geom_brain(
-    atlas = cerebellum_anatom(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
-```
-
-## Buckner 7-network
-
-```{r}
-#| label: cerebellum-buckner7
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_buckner7(),
+    atlas = buckner7(),
     mapping = aes(fill = label),
     show.legend = FALSE
   ) +
@@ -85,7 +72,7 @@ ggplot() +
 #| label: cerebellum-buckner17
 ggplot() +
   geom_brain(
-    atlas = cerebellum_buckner17(),
+    atlas = buckner17(),
     mapping = aes(fill = label),
     show.legend = FALSE
   ) +
@@ -98,7 +85,7 @@ ggplot() +
 #| label: cerebellum-ji10
 ggplot() +
   geom_brain(
-    atlas = cerebellum_ji10(),
+    atlas = ji10(),
     mapping = aes(fill = label),
     show.legend = FALSE
   ) +
@@ -111,7 +98,7 @@ ggplot() +
 #| label: cerebellum-mdtb10
 ggplot() +
   geom_brain(
-    atlas = cerebellum_mdtb10(),
+    atlas = mdtb10(),
     mapping = aes(fill = label),
     show.legend = FALSE
   ) +
@@ -124,7 +111,7 @@ ggplot() +
 #| label: cerebellum-xue10
 ggplot() +
   geom_brain(
-    atlas = cerebellum_xue10(),
+    atlas = xue10(),
     mapping = aes(fill = label),
     show.legend = FALSE
   ) +
@@ -137,7 +124,7 @@ ggplot() +
 #| label: cerebellum-nettekoven32
 ggplot() +
   geom_brain(
-    atlas = cerebellum_nettekoven32(),
+    atlas = nettekoven32(),
     mapping = aes(fill = label),
     show.legend = FALSE
   ) +
@@ -150,7 +137,7 @@ ggplot() +
 #| label: cerebellum-nettekoven68
 ggplot() +
   geom_brain(
-    atlas = cerebellum_nettekoven68(),
+    atlas = nettekoven68(),
     mapping = aes(fill = label),
     show.legend = FALSE
   ) +

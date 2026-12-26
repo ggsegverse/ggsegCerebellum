@@ -1,6 +1,6 @@
 Package: ggsegCerebellum
 Title: Cerebellar Atlases for the 'ggsegverse' Ecosystem
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(person("Athanasia Mo", "Mowinckel",
                     email = "a.m.mowinckel@psykologi.uio.no",
                     role = c("aut", "cre"),
@@ -21,8 +21,10 @@ Depends:
 Imports:
     ggseg.formats (>= 0.0.4.9073)
 Suggests:
-    ggseg (>= 2.2.1.9042),
     ggplot2,
+    ggseg (>= 2.2.1.9042),
+    knitr,
+    rmarkdown,
     testthat (>= 3.0.0),
     vdiffr
 Remotes:

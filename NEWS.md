@@ -1,3 +1,7 @@
+# ggsegCerebellum 0.1.1
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegCerebellum 0.1.0
 
 - `buckner7`, `buckner17`, `ji10`, `mdtb10`, `nettekoven32`, `nettekoven68`
