@@ -54,6 +54,7 @@ pak::pak("ggsegverse/ggsegCerebellum")
 ```{r}
 #| label: cerebellum-buckner7
 library(ggseg)
+library(ggseg.formats)
 library(ggsegCerebellum)
 plot(buckner7())
 ```
