@@ -7,7 +7,7 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegCerebellum",
   "issueTracker": "https://github.com/ggsegverse/ggsegCerebellum/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -42,6 +42,18 @@
   "softwareSuggestions": [
     {
       "@type": "SoftwareApplication",
+      "identifier": "ggplot2",
+      "name": "ggplot2",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=ggplot2"
+    },
+    {
+      "@type": "SoftwareApplication",
       "identifier": "ggseg",
       "name": "ggseg",
       "version": ">= 2.2.1.9042",
@@ -55,15 +67,27 @@
     },
     {
       "@type": "SoftwareApplication",
-      "identifier": "ggplot2",
-      "name": "ggplot2",
+      "identifier": "knitr",
+      "name": "knitr",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
         "name": "Comprehensive R Archive Network (CRAN)",
         "url": "https://cran.r-project.org"
       },
-      "sameAs": "https://CRAN.R-project.org/package=ggplot2"
+      "sameAs": "https://CRAN.R-project.org/package=knitr"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "rmarkdown",
+      "name": "rmarkdown",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=rmarkdown"
     },
     {
       "@type": "SoftwareApplication",
@@ -113,7 +137,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "3403.366KB",
+  "fileSize": "3403.47KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegCerebellum/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegCerebellum/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegCerebellum/actions/workflows/R-CMD-check.yaml"
