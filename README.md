@@ -10,7 +10,7 @@
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegCerebellum.png)](https://ggseg.r-universe.dev/ggsegCerebellum)
 <!-- badges: end -->
 
-Cerebellar atlases for the ggseg ecosystem.
+Cerebellar atlases for the ggsegverse.
 
 ## Installation
 

@@ -24,7 +24,7 @@ knitr::opts_chunk$set(
 [![r-universe](https://ggseg.r-universe.dev/badges/ggsegCerebellum)](https://ggseg.r-universe.dev/ggsegCerebellum)
 <!-- badges: end -->
 
-Cerebellar atlases for the ggseg ecosystem.
+Cerebellar atlases for the ggsegverse.
 
 ## Installation
 
