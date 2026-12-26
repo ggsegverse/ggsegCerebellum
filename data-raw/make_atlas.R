@@ -96,7 +96,9 @@ for (atl in atlases) {
     }
   )
 
-  if (is.null(result)) next
+  if (is.null(result)) {
+    next
+  }
 
   # Shaping is no longer part of creation, so a freshly built flatmap keeps
   # every vertex the projection produced and plots jagged and over budget.

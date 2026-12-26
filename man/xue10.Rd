@@ -24,19 +24,19 @@ connectivity. \emph{Cerebral Cortex}, 31(2):764-778.
 \doi{10.1093/cercor/bhaa253}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{buckner17}()},
-\code{\link{buckner7}()},
-\code{\link{ji10}()},
-\code{\link{mdtb10}()},
-\code{\link{nettekoven32}()}
+Other ggseg_atlases:
+\code{\link[=buckner17]{buckner17()}},
+\code{\link[=buckner7]{buckner7()}},
+\code{\link[=ji10]{ji10()}},
+\code{\link[=mdtb10]{mdtb10()}},
+\code{\link[=nettekoven32]{nettekoven32()}}
 
-Other cerebellar_atlases: 
-\code{\link{buckner17}()},
-\code{\link{buckner7}()},
-\code{\link{ji10}()},
-\code{\link{mdtb10}()},
-\code{\link{nettekoven32}()}
+Other cerebellar_atlases:
+\code{\link[=buckner17]{buckner17()}},
+\code{\link[=buckner7]{buckner7()}},
+\code{\link[=ji10]{ji10()}},
+\code{\link[=mdtb10]{mdtb10()}},
+\code{\link[=nettekoven32]{nettekoven32()}}
 }
 \concept{cerebellar_atlases}
 \concept{ggseg_atlases}

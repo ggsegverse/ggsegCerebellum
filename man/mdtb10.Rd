@@ -24,19 +24,19 @@ battery. \emph{Nature Neuroscience}, 22(8):1371-1378.
 \doi{10.1038/s41593-019-0436-x}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{buckner17}()},
-\code{\link{buckner7}()},
-\code{\link{ji10}()},
-\code{\link{nettekoven32}()},
-\code{\link{xue10}()}
+Other ggseg_atlases:
+\code{\link[=buckner17]{buckner17()}},
+\code{\link[=buckner7]{buckner7()}},
+\code{\link[=ji10]{ji10()}},
+\code{\link[=nettekoven32]{nettekoven32()}},
+\code{\link[=xue10]{xue10()}}
 
-Other cerebellar_atlases: 
-\code{\link{buckner17}()},
-\code{\link{buckner7}()},
-\code{\link{ji10}()},
-\code{\link{nettekoven32}()},
-\code{\link{xue10}()}
+Other cerebellar_atlases:
+\code{\link[=buckner17]{buckner17()}},
+\code{\link[=buckner7]{buckner7()}},
+\code{\link[=ji10]{ji10()}},
+\code{\link[=nettekoven32]{nettekoven32()}},
+\code{\link[=xue10]{xue10()}}
 }
 \concept{cerebellar_atlases}
 \concept{ggseg_atlases}

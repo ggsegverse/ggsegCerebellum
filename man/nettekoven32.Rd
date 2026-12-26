@@ -32,19 +32,19 @@ of the human cerebellum for functional precision mapping.
 \doi{10.1038/s41467-024-52371-w}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{buckner17}()},
-\code{\link{buckner7}()},
-\code{\link{ji10}()},
-\code{\link{mdtb10}()},
-\code{\link{xue10}()}
+Other ggseg_atlases:
+\code{\link[=buckner17]{buckner17()}},
+\code{\link[=buckner7]{buckner7()}},
+\code{\link[=ji10]{ji10()}},
+\code{\link[=mdtb10]{mdtb10()}},
+\code{\link[=xue10]{xue10()}}
 
-Other cerebellar_atlases: 
-\code{\link{buckner17}()},
-\code{\link{buckner7}()},
-\code{\link{ji10}()},
-\code{\link{mdtb10}()},
-\code{\link{xue10}()}
+Other cerebellar_atlases:
+\code{\link[=buckner17]{buckner17()}},
+\code{\link[=buckner7]{buckner7()}},
+\code{\link[=ji10]{ji10()}},
+\code{\link[=mdtb10]{mdtb10()}},
+\code{\link[=xue10]{xue10()}}
 }
 \concept{cerebellar_atlases}
 \concept{ggseg_atlases}

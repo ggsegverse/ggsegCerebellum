@@ -24,19 +24,19 @@ cortical-subcortical functional network organization.
 \doi{10.1016/j.neuroimage.2018.10.006}
 }
 \seealso{
-Other ggseg_atlases: 
-\code{\link{buckner17}()},
-\code{\link{buckner7}()},
-\code{\link{mdtb10}()},
-\code{\link{nettekoven32}()},
-\code{\link{xue10}()}
+Other ggseg_atlases:
+\code{\link[=buckner17]{buckner17()}},
+\code{\link[=buckner7]{buckner7()}},
+\code{\link[=mdtb10]{mdtb10()}},
+\code{\link[=nettekoven32]{nettekoven32()}},
+\code{\link[=xue10]{xue10()}}
 
-Other cerebellar_atlases: 
-\code{\link{buckner17}()},
-\code{\link{buckner7}()},
-\code{\link{mdtb10}()},
-\code{\link{nettekoven32}()},
-\code{\link{xue10}()}
+Other cerebellar_atlases:
+\code{\link[=buckner17]{buckner17()}},
+\code{\link[=buckner7]{buckner7()}},
+\code{\link[=mdtb10]{mdtb10()}},
+\code{\link[=nettekoven32]{nettekoven32()}},
+\code{\link[=xue10]{xue10()}}
 }
 \concept{cerebellar_atlases}
 \concept{ggseg_atlases}

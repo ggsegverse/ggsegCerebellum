@@ -1,6 +1,11 @@
 atlas_names <- c(
-  "buckner7", "buckner17", "ji10",
-  "mdtb10", "xue10", "nettekoven32", "nettekoven68"
+  "buckner7",
+  "buckner17",
+  "ji10",
+  "mdtb10",
+  "xue10",
+  "nettekoven32",
+  "nettekoven68"
 )
 
 for (nm in atlas_names) {
