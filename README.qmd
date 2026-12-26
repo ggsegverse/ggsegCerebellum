@@ -49,23 +49,6 @@ You can install this package from [GitHub](https://github.com/) with:
 pak::pak("ggsegverse/ggsegCerebellum")
 ```
 
-## Anatomical atlas
-
-```{r}
-#| label: cerebellum-anatom
-library(ggseg)
-library(ggsegCerebellum)
-library(ggplot2)
-
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_anatom(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
-```
-
 ## Buckner 7-network
 
 ```{r}
