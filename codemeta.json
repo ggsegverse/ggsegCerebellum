@@ -137,7 +137,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "3403.47KB",
+  "fileSize": "3404.274KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegCerebellum/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegCerebellum/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegCerebellum/actions/workflows/R-CMD-check.yaml"
