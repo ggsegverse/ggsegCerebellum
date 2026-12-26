@@ -54,94 +54,51 @@ pak::pak("ggsegverse/ggsegCerebellum")
 ```{r}
 #| label: cerebellum-buckner7
 library(ggseg)
+library(ggseg.formats)
 library(ggsegCerebellum)
-library(ggplot2)
-
-ggplot() +
-  geom_brain(
-    atlas = buckner7(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(buckner7())
 ```
 
 ## Buckner 17-network
 
 ```{r}
 #| label: cerebellum-buckner17
-ggplot() +
-  geom_brain(
-    atlas = buckner17(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(buckner17())
 ```
 
 ## Ji 10
 
 ```{r}
 #| label: cerebellum-ji10
-ggplot() +
-  geom_brain(
-    atlas = ji10(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(ji10())
 ```
 
 ## MDTB 10
 
 ```{r}
 #| label: cerebellum-mdtb10
-ggplot() +
-  geom_brain(
-    atlas = mdtb10(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(mdtb10())
 ```
 
 ## Xue 10
 
 ```{r}
 #| label: cerebellum-xue10
-ggplot() +
-  geom_brain(
-    atlas = xue10(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(xue10())
 ```
 
 ## Nettekoven 32
 
 ```{r}
 #| label: cerebellum-nettekoven32
-ggplot() +
-  geom_brain(
-    atlas = nettekoven32(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(nettekoven32())
 ```
 
 ## Nettekoven 68
 
 ```{r}
 #| label: cerebellum-nettekoven68
-ggplot() +
-  geom_brain(
-    atlas = nettekoven68(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(nettekoven68())
 ```
 
 ## Data source
