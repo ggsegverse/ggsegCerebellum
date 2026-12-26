@@ -53,6 +53,10 @@ pak::pak("ggsegverse/ggsegCerebellum")
 
 ```{r}
 #| label: cerebellum-buckner7
+library(ggseg)
+library(ggsegCerebellum)
+library(ggplot2)
+
 ggplot() +
   geom_brain(
     atlas = buckner7(),
