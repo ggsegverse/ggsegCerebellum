@@ -30,7 +30,7 @@ Suggests:
 Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats
-URL: https://github.com/ggsegverse/ggsegCerebellum
+URL: https://ggsegverse.github.io/ggsegCerebellum/, https://github.com/ggsegverse/ggsegCerebellum
 BugReports: https://github.com/ggsegverse/ggsegCerebellum/issues
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
