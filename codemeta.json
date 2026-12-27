@@ -4,6 +4,7 @@
   "identifier": "ggsegCerebellum",
   "description": "Collection of cerebellar parcellation atlases for the 'ggsegverse' ecosystem. Includes anatomical (Diedrichsen 2009), resting-state network (Buckner 2011, Ji 2019, Xue 2021), task-based (King/MDTB 2019), and hierarchical functional (Nettekoven 2024) parcellations. All atlases derived from the DiedrichsenLab cerebellar atlas collection.",
   "name": "ggsegCerebellum: Cerebellar Atlases for the 'ggsegverse' Ecosystem",
+  "relatedLink": "https://ggsegverse.github.io/ggsegCerebellum/",
   "codeRepository": "https://github.com/ggsegverse/ggsegCerebellum",
   "issueTracker": "https://github.com/ggsegverse/ggsegCerebellum/issues",
   "license": "https://spdx.org/licenses/MIT",
@@ -137,7 +138,7 @@
     },
     "SystemRequirements": null
   },
-  "fileSize": "3404.274KB",
+  "fileSize": "3732.253KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegCerebellum/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegCerebellum/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegCerebellum/actions/workflows/R-CMD-check.yaml"
