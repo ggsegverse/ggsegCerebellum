@@ -7,7 +7,7 @@
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/ggsegverse/ggsegCerebellum/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ggsegverse/ggsegCerebellum/actions/workflows/R-CMD-check.yaml)
-[![r-universe](https://ggseg.r-universe.dev/badges/ggsegCerebellum.png)](https://ggseg.r-universe.dev/ggsegCerebellum)
+[![r-universe](https://ggsegverse.r-universe.dev/badges/ggsegCerebellum.png)](https://ggsegverse.r-universe.dev/ggsegCerebellum)
 <!-- badges: end -->
 
 Cerebellar atlases for the ggsegverse.
@@ -15,11 +15,11 @@ Cerebellar atlases for the ggsegverse.
 ## Installation
 
 We recommend installing the ggseg-atlases through the ggseg
-[r-universe](https://ggseg.r-universe.dev/ui#builds):
+[r-universe](https://ggsegverse.r-universe.dev/#builds):
 
 ``` r
 options(repos = c(
-  ggseg = "https://ggseg.r-universe.dev",
+  ggsegverse = "https://ggsegverse.r-universe.dev",
   CRAN = "https://cloud.r-project.org"
 ))
 
