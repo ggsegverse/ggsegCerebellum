@@ -33,35 +33,13 @@ You can install this package from [GitHub](https://github.com/) with:
 pak::pak("ggsegverse/ggsegCerebellum")
 ```
 
-## Anatomical atlas
-
-``` r
-library(ggseg)
-library(ggsegCerebellum)
-library(ggplot2)
-
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_anatom(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
-```
-
-<img src="man/figures/README-cerebellum-anatom-1.png"
-style="width:100.0%" />
-
 ## Buckner 7-network
 
 ``` r
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_buckner7(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+library(ggseg)
+library(ggseg.formats)
+library(ggsegCerebellum)
+plot(buckner7())
 ```
 
 <img src="man/figures/README-cerebellum-buckner7-1.png"
@@ -70,13 +48,7 @@ style="width:100.0%" />
 ## Buckner 17-network
 
 ``` r
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_buckner17(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(buckner17())
 ```
 
 <img src="man/figures/README-cerebellum-buckner17-1.png"
@@ -85,13 +57,7 @@ style="width:100.0%" />
 ## Ji 10
 
 ``` r
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_ji10(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(ji10())
 ```
 
 <img src="man/figures/README-cerebellum-ji10-1.png"
@@ -100,13 +66,7 @@ style="width:100.0%" />
 ## MDTB 10
 
 ``` r
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_mdtb10(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(mdtb10())
 ```
 
 <img src="man/figures/README-cerebellum-mdtb10-1.png"
@@ -115,13 +75,7 @@ style="width:100.0%" />
 ## Xue 10
 
 ``` r
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_xue10(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(xue10())
 ```
 
 <img src="man/figures/README-cerebellum-xue10-1.png"
@@ -130,13 +84,7 @@ style="width:100.0%" />
 ## Nettekoven 32
 
 ``` r
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_nettekoven32(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(nettekoven32())
 ```
 
 <img src="man/figures/README-cerebellum-nettekoven32-1.png"
@@ -145,13 +93,7 @@ style="width:100.0%" />
 ## Nettekoven 68
 
 ``` r
-ggplot() +
-  geom_brain(
-    atlas = cerebellum_nettekoven68(),
-    mapping = aes(fill = label),
-    show.legend = FALSE
-  ) +
-  theme_void()
+plot(nettekoven68())
 ```
 
 <img src="man/figures/README-cerebellum-nettekoven68-1.png"
