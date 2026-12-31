@@ -52,17 +52,17 @@ buckner17()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>       hemi        region                 label       display
-#> 1  midline  17networks 1  midline_17Networks_1  17Networks_1
-#> 2  midline  17networks 2  midline_17Networks_2  17Networks_2
-#> 3  midline  17networks 3  midline_17Networks_3  17Networks_3
-#> 4  midline  17networks 4  midline_17Networks_4  17Networks_4
-#> 5  midline  17networks 5  midline_17Networks_5  17Networks_5
-#> 6  midline  17networks 6  midline_17Networks_6  17Networks_6
-#> 7  midline  17networks 7  midline_17Networks_7  17Networks_7
-#> 8  midline  17networks 8  midline_17Networks_8  17Networks_8
-#> 9  midline  17networks 9  midline_17Networks_9  17Networks_9
-#> 10 midline 17networks 10 midline_17Networks_10 17Networks_10
+#>       hemi region                 label       display
+#> 1  midline      1  midline_17Networks_1  17Networks 1
+#> 2  midline      2  midline_17Networks_2  17Networks 2
+#> 3  midline      3  midline_17Networks_3  17Networks 3
+#> 4  midline      4  midline_17Networks_4  17Networks 4
+#> 5  midline      5  midline_17Networks_5  17Networks 5
+#> 6  midline      6  midline_17Networks_6  17Networks 6
+#> 7  midline      7  midline_17Networks_7  17Networks 7
+#> 8  midline      8  midline_17Networks_8  17Networks 8
+#> 9  midline      9  midline_17Networks_9  17Networks 9
+#> 10 midline     10 midline_17Networks_10 17Networks 10
 #> ... with 7 more rows
 plot(buckner17())
 ```

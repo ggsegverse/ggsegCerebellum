@@ -14,13 +14,13 @@ Source:
 [`DESCRIPTION`](https://github.com/ggsegverse/ggsegCerebellum/blob/main/DESCRIPTION)
 
 Mowinckel A, Vidal-Pineiro D (2026). *ggsegCerebellum: Cerebellar
-Atlases for the 'ggsegverse' Ecosystem*. R package version 0.1.1,
+Atlases for the 'ggsegverse' Ecosystem*. R package version 0.1.2,
 <https://ggsegverse.github.io/ggsegCerebellum/>.
 
     @Manual{,
       title = {ggsegCerebellum: Cerebellar Atlases for the 'ggsegverse' Ecosystem},
       author = {Athanasia Mo Mowinckel and Didac Vidal-Pineiro},
       year = {2026},
-      note = {R package version 0.1.1},
+      note = {R package version 0.1.2},
       url = {https://ggsegverse.github.io/ggsegCerebellum/},
     }

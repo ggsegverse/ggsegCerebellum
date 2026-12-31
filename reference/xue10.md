@@ -52,16 +52,16 @@ xue10()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>       hemi     region              label    display
-#> 1  midline  network 1  midline_Network_1  Network_1
-#> 2  midline  network 2  midline_Network_2  Network_2
-#> 3  midline  network 3  midline_Network_3  Network_3
-#> 4  midline  network 4  midline_Network_4  Network_4
-#> 5  midline  network 5  midline_Network_5  Network_5
-#> 6  midline  network 6  midline_Network_6  Network_6
-#> 7  midline  network 7  midline_Network_7  Network_7
-#> 8  midline  network 8  midline_Network_8  Network_8
-#> 9  midline  network 9  midline_Network_9  Network_9
-#> 10 midline network 10 midline_Network_10 Network_10
+#>       hemi region              label    display
+#> 1  midline      1  midline_Network_1  Network 1
+#> 2  midline      2  midline_Network_2  Network 2
+#> 3  midline      3  midline_Network_3  Network 3
+#> 4  midline      4  midline_Network_4  Network 4
+#> 5  midline      5  midline_Network_5  Network 5
+#> 6  midline      6  midline_Network_6  Network 6
+#> 7  midline      7  midline_Network_7  Network 7
+#> 8  midline      8  midline_Network_8  Network 8
+#> 9  midline      9  midline_Network_9  Network 9
+#> 10 midline     10 midline_Network_10 Network 10
 plot(xue10())
 ```

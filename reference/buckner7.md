@@ -52,13 +52,13 @@ buckner7()
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (vertices)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>      hemi      region               label     display
-#> 1 midline 7networks 1 midline_7Networks_1 7Networks_1
-#> 2 midline 7networks 2 midline_7Networks_2 7Networks_2
-#> 3 midline 7networks 3 midline_7Networks_3 7Networks_3
-#> 4 midline 7networks 4 midline_7Networks_4 7Networks_4
-#> 5 midline 7networks 5 midline_7Networks_5 7Networks_5
-#> 6 midline 7networks 6 midline_7Networks_6 7Networks_6
-#> 7 midline 7networks 7 midline_7Networks_7 7Networks_7
+#>      hemi region               label     display
+#> 1 midline      1 midline_7Networks_1 7Networks 1
+#> 2 midline      2 midline_7Networks_2 7Networks 2
+#> 3 midline      3 midline_7Networks_3 7Networks 3
+#> 4 midline      4 midline_7Networks_4 7Networks 4
+#> 5 midline      5 midline_7Networks_5 7Networks 5
+#> 6 midline      6 midline_7Networks_6 7Networks 6
+#> 7 midline      7 midline_7Networks_7 7Networks 7
 plot(buckner7())
 ```
